@@ -1,4 +1,4 @@
-FROM dunglas/frankenphp:1-php8.3 AS base
+FROM dunglas/frankenphp:1-php8.5 AS base
 
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 

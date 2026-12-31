@@ -190,7 +190,7 @@ vault become regular notes in the sidebar.
 
 ## Stack
 
-Symfony 7.4 (PHP 8.3) on FrankenPHP, PostgreSQL 16, all via docker-compose.
+Symfony 7.4 (PHP 8.5) on FrankenPHP, PostgreSQL 16, all via docker-compose.
 No JavaScript beyond a single small file for remembering sidebar
 expand/collapse state.
 
