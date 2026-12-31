@@ -10,12 +10,12 @@
         "doctrine/doctrine-bundle": "^2.19",
         "doctrine/doctrine-migrations-bundle": "^3.7",
         "doctrine/orm": "^3.6",
-        "league/commonmark": "^2.10",
+        "league/commonmark": "^2.13.1",
         "nyholm/psr7": "^1.8",
         "nyholm/psr7-server": "^1.1",
         "symfony/console": "7.4.*",
         "symfony/dotenv": "7.4.*",
-        "symfony/flex": "^2",
+        "symfony/flex": "^2.12",
         "symfony/framework-bundle": "7.4.*",
         "symfony/mcp-bundle": "^0.12.0",
         "symfony/process": "7.4.*",
@@ -34,7 +34,7 @@
         "bump-after-update": true,
         "sort-packages": true,
         "platform": {
-            "php": "8.3.99"
+            "php": "8.5.99"
         }
     },
     "autoload": {
@@ -82,6 +82,6 @@
         "phpunit/phpunit": "^12.0",
         "symfony/browser-kit": "7.4.*",
         "symfony/css-selector": "7.4.*",
-        "symfony/maker-bundle": "^1.67"
+        "symfony/maker-bundle": "^1.68"
     }
 }
